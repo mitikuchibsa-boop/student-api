@@ -15,7 +15,7 @@ let students = [
   {
     id: 2,
     name: "Hanna Bekele",
-    email: "hanna.bekele@astu.edu.et",
+    email: "hanna.bekele@gmail.com",
     course: "Backend Node.js",
   },
 ];
